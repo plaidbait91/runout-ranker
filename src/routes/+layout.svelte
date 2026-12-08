@@ -10,4 +10,10 @@
 	<link rel="icon" href={favicon} />
 </svelte:head>
 
+<nav>
+	<a href="/">Home</a>
+	<a href="rank">Rank</a>
+	<a href="/about">About</a>
+</nav>
+
 {@render children()}
